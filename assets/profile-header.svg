@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Thilak Mohan — RTL and VLSI Design</title>
+<desc id="desc">Dark semiconductor-inspired banner with circuit traces and a digital chip motif.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#07111d"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#22d3a6"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#223247" stroke-width="1" opacity=".42"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+<g fill="none" stroke="#2b7894" stroke-width="2" opacity=".72">
+ <path d="M710 0v54h68v40h82v-26h64"/><path d="M1200 82h-72v52h-80v42h-70"/>
+ <path d="M1200 238h-110v-42h-58v-38h-62"/><path d="M845 320v-48h-72v-34h-58"/>
+ <path d="M1010 0v36h-42v30h-58"/><path d="M680 188h-56v-38h-42v-40h-52"/>
+</g>
+<g fill="#38bdf8">
+ <circle cx="860" cy="94" r="4"/><circle cx="1048" cy="176" r="4"/><circle cx="1032" cy="196" r="4"/><circle cx="715" cy="238" r="4"/><circle cx="910" cy="66" r="4"/>
+</g>
+<g transform="translate(895 91)">
+ <rect x="0" y="0" width="174" height="138" rx="16" fill="#0c1b2a" stroke="url(#accent)" stroke-width="2"/>
+ <rect x="24" y="23" width="126" height="92" rx="9" fill="#12283b" stroke="#2c6178"/>
+ <path d="M-18 24h18M-18 48h18M-18 72h18M-18 96h18M-18 120h18M174 24h18M174 48h18M174 72h18M174 96h18M174 120h18M28 -18v18M56 -18v18M84 -18v18M112 -18v18M140 -18v18M28 138v18M56 138v18M84 138v18M112 138v18M140 138v18" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+ <path d="M52 69h18l12-18 16 36 14-18h14" fill="none" stroke="#22d3a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="87" y="105" text-anchor="middle" fill="#a9c7d8" font-family="monospace" font-size="10" letter-spacing="2">RTL / SoC</text>
+</g>
+<text x="72" y="112" fill="#e6f3fb" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">THILAK MOHAN</text>
+<rect x="74" y="137" width="72" height="4" rx="2" fill="url(#accent)"/>
+<text x="74" y="180" fill="#8fdcf5" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="1.5">ECE UNDERGRADUATE  ·  VLSI &amp; RTL DESIGN</text>
+<text x="74" y="220" fill="#a8b8c8" font-family="Arial, Helvetica, sans-serif" font-size="16">Building digital systems, exploring SoC architecture, learning silicon design.</text>
+<text x="74" y="278" fill="#58758a" font-family="monospace" font-size="12" letter-spacing="2">DESIGN  /  VERIFY  /  IMPLEMENT</text>
+</svg>
